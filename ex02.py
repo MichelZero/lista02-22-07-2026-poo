@@ -13,6 +13,9 @@ class Lampada:
     def desligar(self):
         self._ligada = False
 
+    # Método para verificar se a lâmpada está ligada
+    # Verificação do estado da lâmpada
+    # usei opcional o "->" bool para indicar que o método retorna um valor booleano
     def esta_ligada(self) -> bool:
         return self._ligada
       
