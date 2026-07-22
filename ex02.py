@@ -15,7 +15,7 @@ class Lampada:
 
     # Método para verificar se a lâmpada está ligada
     # Verificação do estado da lâmpada
-    # usei opcional o "->" bool para indicar que o método retorna um valor booleano
+    # usei opcional o "->" bool para indicar que o método retorna um valor bool
     def esta_ligada(self) -> bool:
         return self._ligada
       
